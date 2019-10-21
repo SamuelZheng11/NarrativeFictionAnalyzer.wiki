@@ -46,7 +46,11 @@ file that defines the way a respective screen should look
 defines what should be done on the respective screen when a button is clicked 
 ## ui/words.jpg: 
 background image, retrieved from "https://www.google.com/search?hl=en-NZ&sxsrf=ACYBGNT6Tl19JgH462TGkyPHkps2sNLa4w:1571461498174&q=visual+arts&tbm=isch&tbs=simg:CAQSkwEJ4lLaFPAfWjcahwELEKjU2AQaAAwLELCMpwgaYgpgCAMSKOoJvAPpCd4I7QmPCt8I3wnSAqQTsTWZNbko0yf5Pbk1mjWyNe4igzcaMDMeryL7CjaVprUmMFNys1jQY_1knnUubo-8U5l_1FRkwg95rJHpyFRyX5Wd06suNqECAEDAsQjq7-CBoKCggIARIEqUv2Igw&sa=X&ved=0ahUKEwjYvoGjxqflAhVOT30KHT0IA6oQwg4ILigA&biw=1536&bih=722#imgrc=owYF5GwkRMuPDM"
-## ui/SceneCommons: static class defining methods that all controllers can call, eg return to main menu function
-## ui/SceneLoader: assists with switching between screens eg main menu screen -> load models screen
-## ui/UIConstants: Used to define file extensions and other constant strings/numbers used by all controllers
-## ui/UILauncher: Sets up the application's UI for view/launch
+## ui/SceneCommons: 
+static class defining methods that all controllers can call, eg return to main menu function
+## ui/SceneLoader: 
+assists with switching between screens eg main menu screen -> load models screen
+## ui/UIConstants: 
+Used to define file extensions and other constant strings/numbers used by all controllers
+## ui/UILauncher: 
+Sets up the application's UI for view/launch
